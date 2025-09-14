@@ -1,3 +1,4 @@
 libvendor
 
 requirements.txt
+.session.vim
