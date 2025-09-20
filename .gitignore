@@ -2,3 +2,6 @@ libvendor
 
 requirements.txt
 .session.vim
+.env
+*/__pycache__/
+*.pycgit push -u origin main
